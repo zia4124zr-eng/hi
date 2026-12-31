@@ -1,0 +1,6 @@
+{
+  "name": "Apex Horizon",
+  "description": "Open-world 3D supercar driving experience with sculpted PBR vehicles, Cannon-es physics, drifting, custom GLB car imports, and dynamic Web Audio engine synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
